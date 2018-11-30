@@ -1,1 +1,0 @@
-https://romannurik.github.io/AndroidAssetStudio/
