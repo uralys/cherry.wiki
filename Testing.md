@@ -3,7 +3,7 @@
 https://developer.android.com/google/play/billing/billing_testing#testing-subscriptions
 --> general account settings, email list for users to use test cards
 
-## deploying on simulator
+## Deploying on iOS simulator
 - rename `.ipa` to `.zip`
 - extract to get the `.app`
 - run and copy to simulator:
