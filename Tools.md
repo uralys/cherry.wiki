@@ -22,6 +22,8 @@ https://www.pexels.com/
 - [book](https://books.google.fr/books?id=wTaJjotNVMEC&pg=PA225&lpg=PA225&dq=game+performance+how+many+system+of+particles+at+the+same+time&source=bl&ots=iAGcpvy865&sig=ACfU3U0X1K0IrOqR-G9zO2lAb_j3pLNeAw&hl=fr&sa=X&ved=2ahUKEwjqiOr-mInhAhUv1eAKHaILCh8Q6AEwBHoECAUQAQ#v=onepage&q=game%20performance%20how%20many%20system%20of%20particles%20at%20the%20same%20time&f=false) 
 - https://forums.coronalabs.com/topic/54190-particles-trail-effect/
 - (http://particle2dx.com/)
+
+blend [function](https://www.khronos.org/registry/OpenGL-Refpages/es2.0/xhtml/glBlendFunc.xml)
 ![](https://user-images.githubusercontent.com/910636/54491589-f05b9d00-48bf-11e9-8456-28db8f98835a.jpeg)
 
 ## assets
