@@ -18,7 +18,8 @@ apktool d kodo.apk && cat kodo/AndroidManifest.xml
 https://www.pexels.com/
 
 ## particle effects
-http://particle2dx.com/
+- http://particle2dx.com/
+- https://forums.coronalabs.com/topic/54190-particles-trail-effect/
 
 ## assets
 - https://romannurik.github.io/AndroidAssetStudio/
