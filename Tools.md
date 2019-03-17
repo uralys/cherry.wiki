@@ -17,6 +17,9 @@ apktool d kodo.apk && cat kodo/AndroidManifest.xml
 ## photos
 https://www.pexels.com/
 
+## particle effects
+http://particle2dx.com/
+
 ## assets
 - https://romannurik.github.io/AndroidAssetStudio/
 - https://graphicmama.com/blog/free-vector-images-for-commercial-use/
