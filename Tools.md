@@ -19,6 +19,7 @@ https://www.pexels.com/
 
 ## particle effects
 - http://particle2dx.com/
+- http://www.effecthub.com/particle2dx
 - https://forums.coronalabs.com/topic/54190-particles-trail-effect/
 
 ## assets
