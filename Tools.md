@@ -41,3 +41,4 @@ blend [function](https://www.khronos.org/registry/OpenGL-Refpages/es2.0/xhtml/gl
 ## read
 - https://developer.nvidia.com/Vulkan
 - https://devblogs.nvidia.com
+- https://www.gamesparks.com/blog/game-producers-battle-for-retention/
