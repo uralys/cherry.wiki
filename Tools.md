@@ -14,6 +14,10 @@ unzip an apk to read .xml
 apktool d kodo.apk && cat kodo/AndroidManifest.xml
 ```
 
+## ios tools 
+- https://github.com/ios-control/ios-deploy
+
+
 ## photos
 https://www.pexels.com/
 
