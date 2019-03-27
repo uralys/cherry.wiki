@@ -30,6 +30,9 @@ https://www.pexels.com/
 blend [function](https://www.khronos.org/registry/OpenGL-Refpages/es2.0/xhtml/glBlendFunc.xml)
 ![](https://user-images.githubusercontent.com/910636/54491589-f05b9d00-48bf-11e9-8456-28db8f98835a.jpeg)
 
+## other libs:
+- shadows https://bitbucket.org/reneaye/corona-2d-shadow-system/overview
+
 ## assets
 #### icons
 - https://freebiesbug.com/psd-freebies/bjango-app-icon-templates/
