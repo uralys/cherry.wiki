@@ -31,6 +31,10 @@ blend [function](https://www.khronos.org/registry/OpenGL-Refpages/es2.0/xhtml/gl
 ![](https://user-images.githubusercontent.com/910636/54491589-f05b9d00-48bf-11e9-8456-28db8f98835a.jpeg)
 
 ## assets
+#### icons
+- https://freebiesbug.com/psd-freebies/bjango-app-icon-templates/
+
+#### sprites
 - https://romannurik.github.io/AndroidAssetStudio/
 - https://graphicmama.com/blog/free-vector-images-for-commercial-use/
 - https://craftpix.net/freebies/
