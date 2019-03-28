@@ -33,6 +33,7 @@ blend [function](https://www.khronos.org/registry/OpenGL-Refpages/es2.0/xhtml/gl
 ## other libs:
 - shadows: https://bitbucket.org/reneaye/corona-2d-shadow-system/overview
 - filters: https://docs.coronalabs.com/guide/graphics/effects.html#filter.bloom
+- puggle: https://gitlab.com/grahamranson/Puggle
 
 ## assets
 #### icons
