@@ -1,4 +1,8 @@
-## apk tools
+## debug on devices
+
+<details>
+  <summary>apk tools</summary>
+
 install on device
 ```
 adb install -r /Users/mad/Projects/releases/_builds/Exalt.apk
@@ -13,9 +17,13 @@ unzip an apk to read .xml
 ```
 apktool d kodo.apk && cat kodo/AndroidManifest.xml
 ```
+</details>
 
-## ios tools 
+<details>
+  <summary>ios tools</summary>
+
 - https://github.com/ios-control/ios-deploy
+</details>
 
 
 ## photos
@@ -27,13 +35,21 @@ https://www.pexels.com/
 - https://forums.coronalabs.com/topic/54190-particles-trail-effect/
 - (http://particle2dx.com/)
 
+<details>
+  <summary>blend</summary>
+
 blend [function](https://www.khronos.org/registry/OpenGL-Refpages/es2.0/xhtml/glBlendFunc.xml)
+
 ![](https://user-images.githubusercontent.com/910636/54491589-f05b9d00-48bf-11e9-8456-28db8f98835a.jpeg)
+
+</details>
 
 ## corona advanced:
 <details>
   <summary>custom easing</summary>
+
 from https://forums.coronalabs.com/topic/69727-how-would-i-customize-an-easing-function/
+
 ```
    local shakeEasing = function(currentTime, duration, startValue, targetDelta)
       local shakeAmplitude = amplitude
