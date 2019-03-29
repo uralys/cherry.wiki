@@ -30,6 +30,27 @@ https://www.pexels.com/
 blend [function](https://www.khronos.org/registry/OpenGL-Refpages/es2.0/xhtml/glBlendFunc.xml)
 ![](https://user-images.githubusercontent.com/910636/54491589-f05b9d00-48bf-11e9-8456-28db8f98835a.jpeg)
 
+## corona advanced:
+<details>
+  <summary>custom easing</summary>
+from https://forums.coronalabs.com/topic/69727-how-would-i-customize-an-easing-function/
+```
+   local shakeEasing = function(currentTime, duration, startValue, targetDelta)
+      local shakeAmplitude = amplitude
+      local timeFactor  = (duration-currentTime)/duration
+      local scaledShake = (timeFactor*shakeAmplitude)+1
+      local randomShake = math.random(scaledShake)
+      return startValue + randomShake - scaledShake * 0.5
+   end
+
+   transition.to(obj , { time = 1000, x = obj.x, y = obj.y, transition = shakeEasing} )
+```
+
+You can find the original Robert Penner easings here:
+https://github.com/EmmanuelOga/easing/blob/master/lib/easing.lua
+
+</details>
+
 ## other libs:
 - shadows: https://bitbucket.org/reneaye/corona-2d-shadow-system/overview
 - filters: https://docs.coronalabs.com/guide/graphics/effects.html#filter.bloom
