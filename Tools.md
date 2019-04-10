@@ -26,8 +26,6 @@ apktool d kodo.apk && cat kodo/AndroidManifest.xml
 </details>
 
 
-## photos
-https://www.pexels.com/
 
 ## particle effects
 - http://www.effecthub.com/particle2dx
@@ -89,6 +87,9 @@ https://github.com/rannerboy/corona-transition2
 ## assets
 #### icons
 - https://freebiesbug.com/psd-freebies/bjango-app-icon-templates/
+
+#### photos
+https://www.pexels.com/
 
 #### sprites
 - https://romannurik.github.io/AndroidAssetStudio/
