@@ -75,6 +75,7 @@ https://github.com/ponywolf/ponyfont
 
 <details>
   <summary>transition2</summary>
+
 https://github.com/rannerboy/corona-transition2
 
 </details>
