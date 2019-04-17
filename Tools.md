@@ -23,8 +23,9 @@ apktool d kodo.apk && cat kodo/AndroidManifest.xml
   <summary>ios tools</summary>
 
 - https://github.com/ios-control/ios-deploy
-</details>
+- https://github.com/ealeksandrov/ProvisionQL
 
+</details>
 
 
 ## particle effects
