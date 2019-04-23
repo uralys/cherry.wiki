@@ -17,6 +17,12 @@ unzip an apk to read .xml
 ```
 apktool d kodo.apk && cat kodo/AndroidManifest.xml
 ```
+
+emulate deeplinks
+```
+adb shell am start -W -a android.intent.action.VIEW -d kodo://<YOUR_ROUTE> com.uralys.kodo
+```
+
 </details>
 
 <details>
