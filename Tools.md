@@ -92,25 +92,6 @@ https://github.com/rannerboy/corona-transition2
 - filters: https://docs.coronalabs.com/guide/graphics/effects.html#filter.bloom
 - puggle: https://gitlab.com/grahamranson/Puggle
 
-## assets
-#### icons
-- https://freebiesbug.com/psd-freebies/bjango-app-icon-templates/
-
-#### photos
-https://www.pexels.com/
-
-#### sprites
-- https://romannurik.github.io/AndroidAssetStudio/
-- https://graphicmama.com/blog/free-vector-images-for-commercial-use/
-- https://craftpix.net/freebies/
-- http://unluckystudio.com/category/freegameart/
-- https://kenney.nl/assets
-- https://mobilegamegraphics.com/product-category/all_products/freestuff/
-- https://marketplace.yoyogames.com/browse/latest?filte
-- http://freegameassets.blogspot.com/
-- http://www.supergameasset.com/free-game-assets
-- https://www.reinerstilesets.de/
-
 ## read
 - https://developer.nvidia.com/Vulkan
 - https://devblogs.nvidia.com
