@@ -1,7 +1,12 @@
-## debug on devices
+## release/debug on devices
 
 <details>
   <summary>apk tools</summary>
+
+generate android keystore
+```
+keytool -genkey -v -keystore XXXXXX.keystore -alias com.uralys.XXXXXX -keyalg RSA -keysize 2048 -validity  99999
+```
 
 install on device
 ```
