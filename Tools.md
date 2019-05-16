@@ -94,6 +94,9 @@ https://github.com/rannerboy/corona-transition2
 
 </details>
 
+## design/prototype:
+- https://www.mockplus.com/
+
 ## other libs:
 - shadows: https://bitbucket.org/reneaye/corona-2d-shadow-system/overview
 - filters: https://docs.coronalabs.com/guide/graphics/effects.html#filter.bloom
