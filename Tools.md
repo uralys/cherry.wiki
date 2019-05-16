@@ -98,6 +98,7 @@ https://github.com/rannerboy/corona-transition2
 - https://www.mockplus.com/
 
 ## other libs:
+- Spine, 2D animation: http://esotericsoftware.com/
 - shadows: https://bitbucket.org/reneaye/corona-2d-shadow-system/overview
 - filters: https://docs.coronalabs.com/guide/graphics/effects.html#filter.bloom
 - puggle: https://gitlab.com/grahamranson/Puggle
