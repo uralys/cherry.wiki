@@ -1,6 +1,6 @@
 ## website
 - landing portfolio/ currently ---> https://personal.jekyllthemes.io/
-- timeline ---> https://codyhouse.co/gem/vertical-timeline/ 
+- timeline: https://github.com/stephane-monnot/react-vertical-timeline
 - landing mobile ---> https://emilbaehr.github.io/automatic-app-landing-page/
 
 ## assets
