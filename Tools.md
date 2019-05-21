@@ -96,6 +96,7 @@ https://github.com/rannerboy/corona-transition2
 
 ## design/prototype:
 - https://www.mockplus.com/
+- https://getpixelsnap.com/
 
 ## other libs:
 - Spine, 2D animation: http://esotericsoftware.com/
