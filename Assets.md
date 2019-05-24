@@ -3,6 +3,10 @@
 - timeline: https://github.com/stephane-monnot/react-vertical-timeline
 - landing mobile ---> https://emilbaehr.github.io/automatic-app-landing-page/
 
+cards: 
+ - central icon https://www.pinterest.fr/pin/317151998736081050/
+ - footer/title/desc https://www.pinterest.fr/pin/316096467567021949/
+
 ## assets
 #### arts
 - https://www.artstation.com/
