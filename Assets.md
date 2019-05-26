@@ -7,6 +7,9 @@ cards:
  - central icon https://www.pinterest.fr/pin/317151998736081050/
  - footer/title/desc https://www.pinterest.fr/pin/316096467567021949/
 
+css:
+- material shadows: https://codepen.io/sdthornton/pen/wBZdXq
+
 ## assets
 #### arts
 - https://www.artstation.com/
