@@ -110,3 +110,4 @@ https://github.com/rannerboy/corona-transition2
 - https://developer.nvidia.com/Vulkan
 - https://devblogs.nvidia.com
 - https://www.gamesparks.com/blog/game-producers-battle-for-retention/
+- https://launchdrawer.com/i-made-react-native-fast-you-can-too-9e61c951ce0
