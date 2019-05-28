@@ -101,10 +101,11 @@ https://github.com/rannerboy/corona-transition2
 - https://getpixelsnap.com/
 
 ## other libs:
+- puggle: https://gitlab.com/grahamranson/Puggle
+- Penlight: https://github.com/stevedonovan/Penlight
 - Spine, 2D animation: http://esotericsoftware.com/
 - shadows: https://bitbucket.org/reneaye/corona-2d-shadow-system/overview
 - filters: https://docs.coronalabs.com/guide/graphics/effects.html#filter.bloom
-- puggle: https://gitlab.com/grahamranson/Puggle
 
 ## read
 - https://developer.nvidia.com/Vulkan
