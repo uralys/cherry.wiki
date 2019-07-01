@@ -13,3 +13,8 @@ iPhone 8 (6939B6EC-52EA-4B69-A644-D4BED5E18B87) (Booted)
 
 [Cherry] xcrun simctl install 6939B6EC-52EA-4B69-A644-D4BED5E18B87 ~/Projects/releases/_builds/Kodo.app
 ```
+
+## testing universal links on iOS simulator
+```
+xcrun simctl openurl booted https://www.uralys.com/router/kodo
+```
