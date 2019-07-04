@@ -1,5 +1,8 @@
 ## release/debug on devices
 
+#### corona native
+- https://coronalabs.com/blog/2017/07/06/using-plugins-in-corona-native-projects-ios/
+
 <details>
   <summary>apk tools</summary>
 
