@@ -18,3 +18,8 @@ iPhone 8 (6939B6EC-52EA-4B69-A644-D4BED5E18B87) (Booted)
 ```
 xcrun simctl openurl booted https://www.uralys.com/router/kodo
 ```
+
+## displaying logs for iOS simulator
+```
+xcrun simctl spawn booted log stream --predicate 'processImagePath endswith "Exalt"'
+```
