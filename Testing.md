@@ -23,3 +23,6 @@ xcrun simctl openurl booted https://www.uralys.com/router/kodo
 ```
 xcrun simctl spawn booted log stream --predicate 'processImagePath endswith "Exalt"'
 ```
+
+## more:
+https://www.iosdev.recipes/simctl/
