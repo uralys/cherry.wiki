@@ -116,3 +116,9 @@ https://github.com/rannerboy/corona-transition2
 - https://devblogs.nvidia.com
 - https://www.gamesparks.com/blog/game-producers-battle-for-retention/
 - https://launchdrawer.com/i-made-react-native-fast-you-can-too-9e61c951ce0
+
+## dynamodb
+scan for all items on a property.list not filled:
+```
+aws dynamodb scan --table-name TABLE --filter-expression 'attribute_not_exists(connectionIds[1])' | cat > plop.json
+```
