@@ -120,5 +120,13 @@ https://github.com/rannerboy/corona-transition2
 ## dynamodb
 scan for all items on a property.list not filled:
 ```
-aws dynamodb scan --table-name TABLE --filter-expression 'attribute_not_exists(connectionIds[1])' | cat > plop.json
+aws dynamodb scan --table-name TABLE --filter-expression 'attribute_not_exists(connectionIds[1])'
+```
+write to file:
+```
+aws dynamodb scan ... | cat > plop.json
+```
+pretty print with `jq`:
+```
+aws dynamodb scan ... | jq "{count: .Count}"
 ```
