@@ -119,6 +119,10 @@ https://github.com/rannerboy/corona-transition2
 - https://www.gamesparks.com/blog/game-producers-battle-for-retention/
 - https://launchdrawer.com/i-made-react-native-fast-you-can-too-9e61c951ce0
 
+## articles
+### game UX tips
+- https://uxplanet.org/game-design-ux-best-practices-guide-4a3078c32099
+
 ## dynamodb
 scan for all items on a property.list not filled:
 ```
