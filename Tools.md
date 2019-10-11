@@ -99,6 +99,8 @@ https://github.com/rannerboy/corona-transition2
 
 </details>
 
+- beziers: https://coronadevelopers.slack.com/archives/C0ASY7G1X/p1570790817018400
+
 ## design/prototype:
 - https://www.mockplus.com/
 - https://getpixelsnap.com/
