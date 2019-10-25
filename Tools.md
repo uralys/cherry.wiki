@@ -31,6 +31,11 @@ emulate deeplinks
 adb shell am start -W -a android.intent.action.VIEW -d kodo://<YOUR_ROUTE> com.uralys.kodo
 ```
 
+build info on device (versionCode/versionName)
+```
+adb shell dumpsys package com.uralys.exalt
+```
+
 </details>
 
 <details>
