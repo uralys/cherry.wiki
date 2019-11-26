@@ -109,6 +109,7 @@ https://github.com/rannerboy/corona-transition2
 ## design/prototype:
 - https://www.mockplus.com/
 - https://getpixelsnap.com/
+- https://affinity.serif.com/fr/
 
 ## other libs:
 - puggle: https://gitlab.com/grahamranson/Puggle
