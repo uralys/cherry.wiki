@@ -36,6 +36,11 @@ build info on device (versionCode/versionName)
 adb shell dumpsys package com.uralys.exalt
 ```
 
+record the screen (thx @SGS)
+```
+adb shell screenrecord /sdcard/test.mp4 --bit-rate 32000000 --time-limit 30
+```
+
 </details>
 
 <details>
