@@ -1,3 +1,8 @@
+## game arts/ui
+- https://gameartpartners.com/royalty-free-gui/
+- https://graphicriver.net/item/space-game-gui-set/10039885
+- https://www.gamedevmarket.net/category/2d/environments/miscellaneous-environments/page/2/
+
 ## website
 - landing portfolio/ currently ---> https://personal.jekyllthemes.io/
 - timeline: https://github.com/stephane-monnot/react-vertical-timeline
