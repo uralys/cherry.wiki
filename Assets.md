@@ -6,8 +6,9 @@
 - PS map tool: https://www.gamedevmarket.net/asset/wirawiri-game-level-map-builder/
 - https://www.vecteezy.com/free-vector/game-ui
 
-## open gameart
-- https://opengameart.org/content/pirate-character-sprites
+
+- pirates: https://opengameart.org/content/pirate-character-sprites
+- top down forest tiles: https://craftpix.net/product/forest-top-down-2d-game-tileset/
 
 ## website
 - landing portfolio/ currently ---> https://personal.jekyllthemes.io/
