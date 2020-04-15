@@ -28,6 +28,9 @@ colors inspiration:
 
 <img src="https://cdnb.artstation.com/p/assets/images/images/023/976/139/large/daniel-hoefsloot-env-sheet-10.jpg" width="400px"/> 
 
+## icons
+- https://game-icons.net/
+
 ## website
 - landing portfolio/ currently ---> https://personal.jekyllthemes.io/
 - timeline: https://github.com/stephane-monnot/react-vertical-timeline
