@@ -28,6 +28,8 @@ colors inspiration:
 
 <img src="https://cdnb.artstation.com/p/assets/images/images/023/976/139/large/daniel-hoefsloot-env-sheet-10.jpg" width="400px"/> 
 
+- palettes: https://lospec.com/palette-list/lospec500#comments
+
 ## icons
 - https://game-icons.net/
 
